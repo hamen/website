@@ -523,17 +523,17 @@ Complete the following steps to upload an Android APK.
 1.  Create an APK using Gradle.
 
     ```console
-    // Go to the Android directory which contains the gradlew script
-    $ pushd android
-
-    // Build a debug APK for Flutter with gradlew
-    // Note that a standard --release build will not include package:integration_test
+    # Build a debug APK for Flutter from the project root
+    # Note that a standard --release build will not include package:integration_test
     $ flutter build apk --debug
 
-    // Build an Android test APK
+    # Go to the Android directory which contains the gradlew script
+    $ pushd android
+
+    # Build an Android test APK
     $ ./gradlew app:assembleAndroidTest
 
-    // Build a debug APK by passing in an integration test
+    # Build a debug APK by passing in an integration test
     $ ./gradlew app:assembleDebug -Ptarget=integration_test/<name>_test.dart
     ```
 
@@ -546,8 +546,8 @@ Complete the following steps to upload an Android APK.
       $ ./gradlew project:task -Pdart-defines="{base64 (key=value)}[, ...]"
       ```
 
-      * `(key=value)}[, ...]`: Replace this with a comma-separated list of
-        key value pairs.
+      * `{base64 (key=value)}[, ...]`: Replace this with a comma-separated
+        list of key value pairs.
 
   1.  Return to your previous directory.
 
